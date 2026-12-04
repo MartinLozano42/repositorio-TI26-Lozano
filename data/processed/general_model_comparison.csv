@@ -1,0 +1,4 @@
+Modelo,Tipo,Objetivo,Resultado principal
+KNN,Supervisado,Predecir compras por sesión,F1-Score: 0.4366
+GMM,No supervisado,Segmentar sesiones,6 segmentos
+Monte Carlo,Aprendizaje por refuerzo,Aprender políticas de promoción simuladas,Recompensa media: 27.791
